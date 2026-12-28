@@ -1,13 +1,36 @@
-# PricePlot para Windows
+# PricePlot · Descargas
 
-[**Descargar PricePlot para Windows x64**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe)
+Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 
-1. Descarga y abre **PricePlot-Setup.exe**.
-2. Pulsa **Instalar**. Si ya usas PricePlot, cierra sus ventanas y elige **Actualizar**.
-3. Abre PricePlot desde Inicio. Para ver los mercados de tu bróker, inicia sesión en MetaTrader 5 en este equipo. Si tienes varias terminales, usa **Ctrl + K**.
+| Plataforma | Versión | Descargar |
+| --- | --- | --- |
+| Windows 64 bits | 10.11.2 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.3 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Android.apk) |
 
-Necesitas Microsoft Edge WebView2. El instalador incluye el motor de la aplicación. Puedes descargar y actualizar sin Git ni cuenta de GitHub.
+## Windows
 
-Desde la versión 10.8.0, PricePlot busca versiones al abrirse. Descarga y verifica las actualizaciones en segundo plano y las instala al cerrar la última ventana. También puedes ir a **Ayuda → Buscar actualizaciones**.
+1. Abre **PricePlot-Setup.exe** y pulsa **Instalar**. Si ya lo tienes, cierra PricePlot y elige **Actualizar**.
+2. Abre **PricePlot** desde Inicio. Necesitas Microsoft Edge WebView2.
 
-PricePlot es una herramienta de análisis. No envía órdenes.
+Desde la versión 10.8.0, PricePlot para Windows busca actualizaciones al abrirse y las instala al cerrar la última ventana. También puedes ir a **Ayuda → Buscar actualizaciones**.
+
+## Android
+
+1. Descarga **PricePlot-Android.apk** en el teléfono y ábrelo desde **Descargas**.
+2. Si Android lo solicita, permite instalar aplicaciones desde el navegador o el gestor de archivos que estás usando.
+3. Pulsa **Instalar** o **Actualizar**. Después puedes desactivar ese permiso.
+
+Para actualizar en Android, descarga el nuevo APK desde esta página e instálalo **sin desinstalar la versión anterior** para conservar tus dibujos y ajustes.
+
+## Ver los mercados de MetaTrader 5 en el teléfono
+
+1. Conecta el PC y el teléfono a la misma red privada. Inicia sesión en MetaTrader 5 en el PC.
+2. En PricePlot para Windows, pulsa **Ctrl + K → Conexiones**. Selecciona la terminal de tu bróker y pulsa **Generar QR**.
+3. En PricePlot para Android, toca **P → Conexiones → Escanear QR**. Permite el acceso a la cámara y apunta al código del PC.
+4. Abre el buscador de mercados y elige **MT5**. Si la lista tarda en aparecer, vuelve a **Conexiones → Actualizar mercados MT5**.
+
+Mantén el PC encendido y PricePlot y MT5 abiertos mientras uses esos mercados. El QR es privado. No lo compartas. El enlace caduca a las 24 horas o al cerrar la ventana del PC.
+
+Para copiar dibujos, pulsa **Compartir** junto al QR en el PC y después **Abrir gráfico y copiar dibujos del PC** en Android. La copia es manual y conserva los dibujos existentes.
+
+PricePlot es una herramienta de análisis de solo lectura. No envía órdenes.
