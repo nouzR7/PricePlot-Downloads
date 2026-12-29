@@ -5,7 +5,7 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 | Plataforma | Versión | Descargar |
 | --- | --- | --- |
 | Windows 64 bits | 10.11.5 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.5 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/ec85d0304175cde5ff09cd75d5995c1aee999664/PricePlot-Android.apk) |
+| Android 9 o posterior | 10.11.6 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/2a5b2bf82634e55182e9e8e4c732ca7d5f6ea3fe/PricePlot-Android.apk) |
 
 ## Windows
 
@@ -16,13 +16,17 @@ Desde la versión 10.8.0, PricePlot para Windows busca actualizaciones al abrirs
 
 ## Android
 
-**Lupa de precisión · 10.11.5** Al arrastrar un dibujo o ajustar una esquina, la lupa amplía el punto de colocación 2,5 veces. Desaparece al soltar el dedo.
+**Si usas la versión 10.11.5 o una anterior, la 10.11.6 es la última actualización que tendrás que descargar e instalar manualmente desde esta página.** A partir de ahora podrás actualizar desde PricePlot sin volver a GitHub.
 
-1. Descarga **PricePlot-Android.apk** en el teléfono y ábrelo desde **Descargas**.
-2. Si Android lo solicita, permite instalar aplicaciones desde el navegador o el gestor de archivos que estás usando.
-3. Pulsa **Instalar** o **Actualizar**. Después puedes desactivar ese permiso.
+1. Descarga **PricePlot-Android.apk** desde la tabla de arriba y ábrelo en **Descargas**.
+2. Si Android te pide permiso, permite la instalación desde el navegador o gestor de archivos que estás usando.
+3. Pulsa **Actualizar** sin desinstalar la versión anterior para conservar tus dibujos y ajustes. Si es tu primera vez, pulsa **Instalar**.
 
-Para actualizar en Android, descarga el nuevo APK desde esta página e instálalo **sin desinstalar la versión anterior** para conservar tus dibujos y ajustes.
+### Próximas actualizaciones
+
+PricePlot buscará nuevas versiones al abrirse. Cuando aparezca el aviso, pulsa **Descargar**. La app verificará el archivo y su firma. Si Android te pide permiso, pulsa **Abrir ajustes**, autoriza a PricePlot y vuelve a la app. Confirma la instalación en la pantalla de Android.
+
+También puedes ir a **Ayuda → Buscar actualizaciones** o **Conexiones → Buscar actualizaciones**.
 
 ## Ver los mercados de MetaTrader 5 en el teléfono
 
