@@ -5,7 +5,7 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 | Plataforma | Versión | Descargar |
 | --- | --- | --- |
 | Windows 64 bits | 10.11.5 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.4 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/469102360973563bdf3c299e42b186ad1a1cf05c/PricePlot-Android.apk) |
+| Android 9 o posterior | 10.11.5 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/ec85d0304175cde5ff09cd75d5995c1aee999664/PricePlot-Android.apk) |
 
 ## Windows
 
@@ -15,6 +15,8 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 Desde la versión 10.8.0, PricePlot para Windows busca actualizaciones al abrirse y las instala al cerrar la última ventana. También puedes ir a **Ayuda → Buscar actualizaciones**.
 
 ## Android
+
+**Lupa de precisión · 10.11.5** Al arrastrar un dibujo o ajustar una esquina, la lupa amplía el punto de colocación 2,5 veces. Desaparece al soltar el dedo.
 
 1. Descarga **PricePlot-Android.apk** en el teléfono y ábrelo desde **Descargas**.
 2. Si Android lo solicita, permite instalar aplicaciones desde el navegador o el gestor de archivos que estás usando.
