@@ -4,8 +4,8 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 
 | Plataforma | Versión | Descargar |
 | --- | --- | --- |
-| Windows 64 bits | 10.11.5 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.6 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/2a5b2bf82634e55182e9e8e4c732ca7d5f6ea3fe/PricePlot-Android.apk) |
+| Windows 64 bits | 10.11.6 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.7 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/759432b54d5aa6bdb884e5a76b346c1348e10fef/PricePlot-Android.apk) |
 
 ## Windows
 
@@ -16,7 +16,7 @@ Desde la versión 10.8.0, PricePlot para Windows busca actualizaciones al abrirs
 
 ## Android
 
-**Si usas la versión 10.11.5 o una anterior, la 10.11.6 es la última actualización que tendrás que descargar e instalar manualmente desde esta página.** A partir de ahora podrás actualizar desde PricePlot sin volver a GitHub.
+**Desde Android 10.11.6 puedes actualizar desde Ayuda → Buscar actualizaciones.** Si tienes una versión anterior, instala directamente el APK de esta página.
 
 1. Descarga **PricePlot-Android.apk** desde la tabla de arriba y ábrelo en **Descargas**.
 2. Si Android te pide permiso, permite la instalación desde el navegador o gestor de archivos que estás usando.
