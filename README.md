@@ -5,7 +5,11 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 | Plataforma | Versión | Descargar |
 | --- | --- | --- |
 | Windows 64 bits | 10.11.12 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.12 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/67e07f732a1a84148cf2862c30cc1d4d9249fb61/PricePlot-Android.apk) |
+| Android 9 o posterior | 10.11.13 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/c83c379f9d27363b4ab374454e91b9511111f7e7/PricePlot-Android.apk) |
+
+## Android 10.11.13
+
+La presentación de inicio usa el reproductor nativo de Android para mejorar la fluidez en vertical y horizontal. Toca la pantalla para saltarla.
 
 ## Novedades de 10.11.12
 
