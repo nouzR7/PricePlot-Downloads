@@ -4,12 +4,14 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 
 | Plataforma | Versión | Descargar |
 | --- | --- | --- |
-| Windows 64 bits | 10.11.11 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.11 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/d704d4cfc56f8fd4bc64903255657261eff6d0a8/PricePlot-Android.apk) |
+| Windows 64 bits | 10.11.12 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.12 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/67e07f732a1a84148cf2862c30cc1d4d9249fb61/PricePlot-Android.apk) |
 
-## Novedades de 10.11.11
+## Novedades de 10.11.12
 
-La animación de inicio ahora se reproduce en Full HD a 60 fotogramas por segundo, con mayor nitidez cuando la vela encaja en la P.
+En Windows y Android, el círculo tiene cuatro controles de tamaño y se mueve desde el centro.
+
+En Android mejoramos la fluidez de la presentación y el fondo vertical, eliminamos el icono recortado y el botón de reproducción, y añadimos sombras a las barras desplazables. Al bloquear dibujos se mantiene la posición de la barra.
 
 Puedes saltar la animación inicial con un clic o un toque. Arrastra las ventanas por el encabezado y las barras de edición y repetición por los puntos. Para acceder a **Plantillas**, haz clic derecho o mantén pulsado el gráfico. El centro del círculo permite moverlo sin cambiar su radio.
 
