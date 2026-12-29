@@ -4,8 +4,12 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 
 | Plataforma | Versión | Descargar |
 | --- | --- | --- |
-| Windows 64 bits | 10.11.12 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.13 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/c83c379f9d27363b4ab374454e91b9511111f7e7/PricePlot-Android.apk) |
+| Windows 64 bits | 10.11.13 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.14 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/01353632a4598279ecfbd4f57ef1a73dad5126b7/PricePlot-Android.apk) |
+
+## Windows 10.11.13 y Android 10.11.14
+
+Al seleccionar o mover un dibujo ya no aparecen etiquetas automáticas en sus puntos de anclaje. Si el cursor coincide con el precio actual durante la edición, el precio actual conserva su lugar en la escala.
 
 ## Android 10.11.13
 
