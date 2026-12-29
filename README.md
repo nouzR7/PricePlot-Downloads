@@ -4,15 +4,19 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 
 | Plataforma | Versión | Descargar |
 | --- | --- | --- |
-| Windows 64 bits | 10.11.6 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.7 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/759432b54d5aa6bdb884e5a76b346c1348e10fef/PricePlot-Android.apk) |
+| Windows 64 bits | 10.11.10 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.10 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/071880412d54a88da8f4319e68f0f81ca0f1ce5f/PricePlot-Android.apk) |
+
+## Novedades de 10.11.10
+
+Puedes saltar la animación inicial con un clic o un toque. Arrastra las ventanas por el encabezado y las barras de edición y repetición por los puntos. Para acceder a **Plantillas**, haz clic derecho o mantén pulsado el gráfico. El centro del círculo permite moverlo sin cambiar su radio.
 
 ## Windows
 
 1. Abre **PricePlot-Setup.exe** y pulsa **Instalar**. Si ya lo tienes, cierra PricePlot y elige **Actualizar**.
 2. Abre **PricePlot** desde Inicio. Necesitas Microsoft Edge WebView2.
 
-Desde la versión 10.8.0, PricePlot para Windows busca actualizaciones al abrirse y las instala al cerrar la última ventana. También puedes ir a **Ayuda → Buscar actualizaciones**.
+Desde la versión 10.11.10, PricePlot busca actualizaciones al abrirse. Pulsa **Actualizar y reiniciar** o **Más tarde**. Si usas una versión anterior con actualización automática, cierra todas las ventanas para completar la instalación. También puedes ir a **Ayuda → Buscar actualizaciones**.
 
 ## Android
 
