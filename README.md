@@ -4,8 +4,15 @@ Elige tu dispositivo. Puedes descargar PricePlot sin Git ni cuenta de GitHub.
 
 | Plataforma | Versión | Descargar |
 | --- | --- | --- |
-| Windows 64 bits | 10.11.13 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.14 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/01353632a4598279ecfbd4f57ef1a73dad5126b7/PricePlot-Android.apk) |
+| Windows 64 bits | 10.11.14 | [**Instalador para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.15 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/801b5f61fe4a5b4e04f682887afba1777bcbdbb6/PricePlot-Android.apk) |
+
+## Windows 10.11.14 y Android 10.11.15
+
+- En **Objetos**, pulsa la mira para centrar la vista y seleccionar un dibujo sin cambiar sus precios ni fechas.
+- Las líneas se pueden mover sobre el relleno de una operación. El dibujo seleccionado pasa al frente mientras lo editas.
+- Las posiciones simuladas sombrean el tramo entre la entrada y el resultado flotante con los colores que elegiste.
+- En Windows puedes iniciar MT5 minimizado al abrir PricePlot. Ajusta esta opción en **Ctrl + K → Conexiones**.
 
 ## Windows 10.11.13 y Android 10.11.14
 
