@@ -9,7 +9,7 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.23 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/a22f5f2221f10ac4743047b7128b150fa4d6e787/PricePlot-Setup.exe) |
+| Windows de 64 bits | 10.11.24 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/f8680f9eb8918618f448e8de4bf749dfeda95afd/PricePlot-Setup.exe) |
 | Android 9 o posterior | 10.11.15 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/801b5f61fe4a5b4e04f682887afba1777bcbdbb6/PricePlot-Android.apk) |
 
 ## Instalar
@@ -54,6 +54,13 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows 10.11.24
+
+**Alertas de precio · Visibles hasta el último sonido**
+
+- La línea y la etiqueta permanecen en el gráfico durante toda la secuencia, también entre sonidos. Desaparecen al terminar la última reproducción.
+- Si pulsas **Silenciar**, se retiran de inmediato. Las nuevas cotizaciones no reinician la secuencia.
 
 ### Windows 10.11.23
 
