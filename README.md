@@ -9,7 +9,7 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.24 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/f8680f9eb8918618f448e8de4bf749dfeda95afd/PricePlot-Setup.exe) |
+| Windows de 64 bits | 10.11.27 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/504d2dc983dcaf59400ec79f44fb59dcd3bf0073/PricePlot-Setup.exe) |
 | Android 9 o posterior | 10.11.24 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/76bd1361719a0ad91dbf41b8d1f101a0c1360117/PricePlot-Android.apk) |
 
 ## Instalar
@@ -54,6 +54,12 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows 10.11.27
+
+- El Journal muestra el resultado neto acumulado de las posiciones completamente cerradas. Los cierres parciales se agrupan al cerrar la posición. El resultado flotante sigue en la tarjeta de la cuenta.
+- Cada escalón representa un cierre. Pasa el cursor para consultar el mercado, la fecha y hora de MT5, la ganancia o pérdida y el neto acumulado.
+- La curva recupera los cierres del historial de MT5 al volver a abrir PricePlot. La escala se ajusta al período elegido y el trazo es más fino, con sombreado suave.
 
 ### Android 10.11.24
 
