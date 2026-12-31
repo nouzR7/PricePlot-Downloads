@@ -9,7 +9,7 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.21 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/7178dff60ffafbfebccb324dc786c2f5996251f9/PricePlot-Setup.exe) |
+| Windows de 64 bits | 10.11.22 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/1c3bdfef049163ae5a92ea89364ef83950919689/PricePlot-Setup.exe) |
 | Android 9 o posterior | 10.11.15 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/801b5f61fe4a5b4e04f682887afba1777bcbdbb6/PricePlot-Android.apk) |
 
 ## Instalar
@@ -54,6 +54,17 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows 10.11.22
+
+**Journal · Diseña tus notas de trading**
+
+- **Alineación** · Coloca el texto y las imágenes a la izquierda, en el centro o a la derecha.
+- **Cuadros de texto** · Selecciona un fragmento y pulsa **Cuadro** para moverlo junto a una captura. Arrastra el control de flechas y ajusta el ancho desde los laterales.
+- **Imágenes** · Arrastra las capturas libremente y ajusta su tamaño desde los bordes o las esquinas. Al guardar se conserva la distribución.
+- **Vista ampliada** · Pulsa el icono junto a la X para ganar espacio mientras escribes. Vuelve a pulsarlo para ver los datos de la operación.
+
+Las notas se guardan en este PC por cuenta. Para actualizar, guarda los cambios y pulsa **Actualizar y reiniciar**.
 
 ### Windows 10.11.21
 
