@@ -10,7 +10,7 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
 | Windows de 64 bits | 10.11.24 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/f8680f9eb8918618f448e8de4bf749dfeda95afd/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.15 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/801b5f61fe4a5b4e04f682887afba1777bcbdbb6/PricePlot-Android.apk) |
+| Android 9 o posterior | 10.11.24 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/76bd1361719a0ad91dbf41b8d1f101a0c1360117/PricePlot-Android.apk) |
 
 ## Instalar
 
@@ -54,6 +54,14 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Android 10.11.24
+
+- **Alertas** · Prueba Cristal y elige de 1 a 20 sonidos con intervalos de 1 a 300 segundos. Mantén PricePlot activo y conectado. La línea y la etiqueta se conservan hasta terminar el último sonido o pulsar **Silenciar**.
+- **Noticias** · Explora 24 canales y filtra por tema, fuente o comunicados oficiales.
+- **Actualización desde la 10.11.15** · Abre PricePlot, pulsa **Descargar** y confirma la instalación en Android. También puedes buscar la actualización en **Ayuda**. Conserva la aplicación instalada para mantener tus datos.
+
+El Journal sigue disponible exclusivamente en Windows.
 
 ### Windows 10.11.24
 
