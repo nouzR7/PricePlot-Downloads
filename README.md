@@ -9,7 +9,7 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.22 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/1c3bdfef049163ae5a92ea89364ef83950919689/PricePlot-Setup.exe) |
+| Windows de 64 bits | 10.11.23 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/a22f5f2221f10ac4743047b7128b150fa4d6e787/PricePlot-Setup.exe) |
 | Android 9 o posterior | 10.11.15 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/801b5f61fe4a5b4e04f682887afba1777bcbdbb6/PricePlot-Android.apk) |
 
 ## Instalar
@@ -54,6 +54,16 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows 10.11.23
+
+**Cristal · Sonido configurable para alertas de precio**
+
+- Al crear o editar una alerta, activa **Sonido · Cristal** y pulsa **Probar sonido** para escucharlo.
+- Elige de **1 a 20 reproducciones** en total y un intervalo de **1 a 300 segundos**. Por defecto suena una vez.
+- Pulsa **Silenciar** en el panel de alertas para detener las repeticiones. La condición se activa una sola vez.
+
+Mantén PricePlot abierto y conectado para recibir avisos.
 
 ### Windows 10.11.22
 
