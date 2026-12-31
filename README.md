@@ -9,7 +9,7 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.14 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/main/PricePlot-Setup.exe) |
+| Windows de 64 bits | 10.11.21 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/7178dff60ffafbfebccb324dc786c2f5996251f9/PricePlot-Setup.exe) |
 | Android 9 o posterior | 10.11.15 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/801b5f61fe4a5b4e04f682887afba1777bcbdbb6/PricePlot-Android.apk) |
 
 ## Instalar
@@ -55,11 +55,25 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 <a id="novedades"></a>
 ## Últimas actualizaciones
 
-### Windows 10.11.14 · Android 10.11.15
+### Windows 10.11.21
+
+**Journal de trading** · Abre **Journal** junto a **Repetición** para consultar tu cuenta de MT5 en la misma ventana. Pulsa **Volver al gráfico** para retomar tu análisis.
+
+- **Estadísticas** · Consulta el resultado neto, la tasa de acierto, el factor de beneficio, el riesgo/beneficio realizado, las rachas y las comisiones. Pulsa **?** en cada indicador para ver cómo se calcula.
+- **Calendario** · Revisa el resultado diario y el total de cada mes según la hora de MT5. El calendario funciona independientemente del período del informe.
+- **Cuaderno de trading** · Guarda notas por cuenta con fecha, mercado, estrategia y resultado. Añade capturas, ajusta su tamaño desde los bordes o las esquinas y personaliza el texto con fuentes, colores, tamaños en píxeles y emojis. Las notas se guardan en tu PC.
+- **MetaTrader 5** · Identifica cada terminal por su bróker. Puedes abrirla junto con PricePlot desde **Ctrl + K → Conexiones**. Al elegir un símbolo de Seguimiento se recupera la conexión con la terminal asociada.
+- **Noticias** · Encuentra más fuentes económicas y financieras, con filtros para consultar los temas que te interesan.
+- **Rendimiento** · El Journal se prepara durante el arranque y se reutiliza al volver. Se corrigieron el redondeo de importes, el registro de comisiones independientes y un problema que podía dejar PricePlot abierto en segundo plano.
+
+<details>
+<summary><strong>Windows 10.11.14 · Android 10.11.15</strong> — Objetos y posiciones simuladas</summary>
 
 - La mira de **Objetos** centra y selecciona un dibujo sin cambiar sus precios ni sus fechas.
 - El dibujo seleccionado pasa al frente mientras lo editas. Puedes mover líneas sobre el relleno de una operación.
 - Las posiciones simuladas sombrean el tramo recorrido entre la entrada y el resultado flotante.
+
+</details>
 
 <details>
 <summary><strong>Windows 10.11.13 · Android 10.11.14</strong> — Edición de dibujos</summary>
