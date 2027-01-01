@@ -9,7 +9,7 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.27 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/504d2dc983dcaf59400ec79f44fb59dcd3bf0073/PricePlot-Setup.exe) |
+| Windows de 64 bits | 10.11.28 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/49c3870e4ca521daf4494871b0ef5f4ea8f48ebb/PricePlot-Setup.exe) |
 | Android 9 o posterior | 10.11.24 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/76bd1361719a0ad91dbf41b8d1f101a0c1360117/PricePlot-Android.apk) |
 
 ## Instalar
@@ -54,6 +54,12 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows 10.11.28
+
+- A partir de esta versión, PricePlot consulta dos rutas de GitHub al iniciar y elige la versión firmada más reciente.
+- Si la conexión falla o todavía aparece la versión anterior, vuelve a consultar en segundo plano sin que tengas que reiniciar la aplicación.
+- Para actualizar desde la 10.11.27, acepta el aviso de inicio o entra en **Ayuda → Buscar actualizaciones**.
 
 ### Windows 10.11.27
 
