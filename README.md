@@ -9,8 +9,8 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.28 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/49c3870e4ca521daf4494871b0ef5f4ea8f48ebb/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.24 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/76bd1361719a0ad91dbf41b8d1f101a0c1360117/PricePlot-Android.apk) |
+| Windows de 64 bits | 10.11.29 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/d24d042f37c1afa472386295dc8595e5bd9c7149/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.29 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/d24d042f37c1afa472386295dc8595e5bd9c7149/PricePlot-Android.apk) |
 
 ## Instalar
 
@@ -54,6 +54,13 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows y Android 10.11.29
+
+- El gráfico avisa de festivos y cierres de mercado. Con suficiente historial de MT5, muestra el día y la hora local de reapertura prevista, incluso tras varios días de cierre. El bróker puede cambiar el horario.
+- Actualiza también el PC vinculado para recibir los horarios de MT5 en Android.
+- Android vuelve a buscar actualizaciones si la primera consulta falla o devuelve una versión anterior. La carga de noticias y seguimiento espera a que termine la animación de inicio.
+- El Journal sigue siendo exclusivo de Windows.
 
 ### Windows 10.11.28
 
