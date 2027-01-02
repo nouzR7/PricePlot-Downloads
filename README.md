@@ -9,7 +9,7 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.33 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/57680f14b85dd605334580500c50e2174a7867a0/PricePlot-Setup.exe) |
+| Windows de 64 bits | 10.11.34 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/fb836c0b15af8bb66a2eb0d3d3c40fa01ecb0528/PricePlot-Setup.exe) |
 | Android 9 o posterior | 10.11.33 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/57680f14b85dd605334580500c50e2174a7867a0/PricePlot-Android.apk) |
 
 ## Instalar
@@ -54,6 +54,12 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows 10.11.34
+
+- Corregimos el desplazamiento en **Centro de trabajo → Conexiones** cuando el QR está activo. Las pestañas se mantienen visibles mientras recorres el panel.
+- **Red del PC** muestra la conexión incluso cuando solo hay una disponible. Para cambiar entre Wi-Fi y Ethernet, selecciona la otra red, pulsa **Generar otro QR** y escanéalo en el teléfono.
+- Android sigue en la versión 10.11.33. Si tenías un enlace activo, vuelve a vincular el teléfono tras reiniciar Windows o PricePlot.
 
 ### Windows y Android 10.11.33
 
