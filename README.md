@@ -9,8 +9,8 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.31 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/ee2412ce495b59e5ee9632b1a7fa0ef83911c657/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.31 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/ee2412ce495b59e5ee9632b1a7fa0ef83911c657/PricePlot-Android.apk) |
+| Windows de 64 bits | 10.11.33 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/57680f14b85dd605334580500c50e2174a7867a0/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.33 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/57680f14b85dd605334580500c50e2174a7867a0/PricePlot-Android.apk) |
 
 ## Instalar
 
@@ -54,6 +54,13 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows y Android 10.11.33
+
+- Las flechas de MT5 marcan las compras y ventas en la vela y el precio de ejecución. La flecha apunta hacia arriba en una compra y hacia abajo en una venta. Las aperturas llevan relleno y los cierres solo contorno.
+- En **Ajustes del gráfico → Apariencia → Operaciones MT5** puedes ocultar las flechas o cambiar su tamaño de 6 a 20 px. El tamaño inicial es **10 px**.
+- En Windows, pasa el cursor sobre una flecha para ver el precio, la fecha y la hora de MT5.
+- Para verlas también en Android, actualiza ambos equipos y activa **Compartir flechas de mis operaciones MT5** en el enlace del PC, en **Ctrl + K → Conexiones**. El permiso termina al cerrar el enlace.
 
 ### Windows y Android 10.11.31
 
