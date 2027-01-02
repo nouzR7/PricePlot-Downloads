@@ -9,8 +9,8 @@ Elige tu dispositivo y pulsa el enlace de la última columna. La descarga es dir
 
 | Dispositivo | Versión | Descarga oficial |
 | :--- | :---: | :--- |
-| Windows de 64 bits | 10.11.29 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/d24d042f37c1afa472386295dc8595e5bd9c7149/PricePlot-Setup.exe) |
-| Android 9 o posterior | 10.11.29 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/d24d042f37c1afa472386295dc8595e5bd9c7149/PricePlot-Android.apk) |
+| Windows de 64 bits | 10.11.31 | [**Descargar para Windows (.exe)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/ee2412ce495b59e5ee9632b1a7fa0ef83911c657/PricePlot-Setup.exe) |
+| Android 9 o posterior | 10.11.31 | [**Aplicación para Android (.apk)**](https://raw.githubusercontent.com/nouzR7/PricePlot-Downloads/ee2412ce495b59e5ee9632b1a7fa0ef83911c657/PricePlot-Android.apk) |
 
 ## Instalar
 
@@ -54,6 +54,12 @@ PricePlot busca nuevas versiones al iniciarse. También puedes ir a **Ayuda → 
 
 <a id="novedades"></a>
 ## Últimas actualizaciones
+
+### Windows y Android 10.11.31
+
+- Al arrastrar el objetivo o el stop de una posición larga o corta, verás la distancia desde la entrada en puntos junto al porcentaje. Al soltar, los puntos desaparecen. Puedes desactivarlos en **Estilo → Ajuste de TP y SL**.
+- En **Ajustes del gráfico → Velas**, elige la anchura mínima de la barra. El valor inicial de **4 px** mantiene separados los cuerpos al alejar el gráfico. Elige **Sin límite** para recuperar el zoom anterior o pulsa **Todo** para ver el historial completo.
+- Mejoramos la nitidez de las mechas y los bordes y corregimos el espaciado irregular con escalas de pantalla fraccionarias.
 
 ### Windows y Android 10.11.29
 
